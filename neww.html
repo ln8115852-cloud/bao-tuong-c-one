@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Báo tường 8/3 - Lớp 12C1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌸 Báo Tường Điện Tử Lớp 12C1</h1>
+  <p>Chào mừng Ngày Quốc tế Phụ nữ 8/3</p>
+</header>
+
+<div class="menu">
+  <button onclick="showPage('home')">Trang chủ</button>
+  <button onclick="showPage('camnghi')">Cảm nghĩ</button>
+  <button onclick="showPage('trian')">Tri ân</button>
+  <button onclick="showPage('gallery')">Thư viện</button>
+  <button onclick="showPage('comment')">Lời chúc</button>
+</div>
+
+<div id="home" class="page">
+  <div class="box">
+    <h2>🌷 Người Phụ Nữ – Bông Hoa Đẹp Nhất Cuộc Đời</h2>
+    <div class="quote">“Không có mặt trời thì hoa không nở, không có phụ nữ thì không có tình yêu.”</div>
+    <p>Ngày 8/3 hằng năm là dịp để cả thế giới tôn vinh những người phụ nữ – những người mẹ, người cô, người chị luôn âm thầm hy sinh và cống hiến cho gia đình và xã hội.</p>
+    <p>Phụ nữ Việt Nam từ xưa đến nay luôn mang trong mình vẻ đẹp dịu dàng, kiên cường và giàu đức hy sinh. Từ những nữ anh hùng trong lịch sử đến những người mẹ tần tảo hôm nay, tất cả đều góp phần làm nên những giá trị tốt đẹp của cuộc sống.</p>
+    <p>Đối với học sinh chúng em, ngày 8/3 là dịp để bày tỏ lòng biết ơn đến mẹ và cô giáo – những người đã nuôi dưỡng, dạy dỗ và luôn yêu thương chúng em vô điều kiện.</p>
+	<img src="a1.jpg">
+  </div>
+</div>
+
+<div id="camnghi" class="page">
+  <div class="box">
+    <h2>💖 Những lời muốn nói</h2>
+    <p>Có lẽ trong cuộc đời mỗi người, mẹ chính là người phụ nữ quan trọng nhất. Mẹ không chỉ sinh ra chúng ta mà còn là người luôn ở bên, dõi theo từng bước trưởng thành của con.</p>
+    <p>Thầy cô dạy chúng em kiến thức, còn mẹ dạy chúng em cách làm người. Những hy sinh thầm lặng của mẹ đôi khi chúng em chưa kịp nhận ra. Chỉ đến khi lớn lên, chúng em mới hiểu được giá trị của tình yêu ấy.</p>
+	<img src="a2.jpg">
+  </div>
+</div>
+
+<div id="trian" class="page">
+  <div class="box">
+    <h2>🌹 Tri ân cô giáo</h2>
+    <p>Cô giáo là người đã chắp cánh cho những ước mơ của chúng em bay cao. Mỗi bài giảng, mỗi lời nhắc nhở đều chứa đựng sự tận tâm và tình yêu thương.</p>
+    <p>Nhân ngày 8/3, chúng em xin gửi tới các cô lời chúc sức khỏe, hạnh phúc và luôn thành công trong sự nghiệp trồng người.</p>
+	<img src="a3.jpg">
+  </div>
+</div>
+
+<div id="gallery" class="page">
+  <div class="box">
+    <h2>📷 Thư viện</h2>
+    <div class="gallery">
+      <img src="co1.jpg">
+      <img src="co2.jpg">
+      <img src="co3.jpg">
+      <img src="lop1.jpg">
+      <img src="lop2.jpg">
+      <img src="lop3.jpg">
+	  <img src="lop4.jpg">
+	  <img src="lop5.jpg">
+	  <img src="lop6.jpg">
+    </div>
+  </div>
+</div>
+
+<div id="comment" class="page">
+  <div class="box">
+    <form action="camon.html">
+  <label>Họ tên:</label><br>
+  <input type="text"><br><br>
+
+  <label>Lời chúc:</label><br>
+  <textarea rows="4"></textarea><br><br>
+
+  <button type="submit">Gửi lời chúc</button>
+</form>
+  </div>
+</div>
+
+<footer>
+  <p>Báo tường điện tử lớp 12C1 – Chào mừng ngày 8/3</p>
+</footer>
+
+<script>
+function showPage(id){
+  let pages = document.querySelectorAll('.page');
+  pages.forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+showPage('home');
+</script>
+
+</body>
+</html>
